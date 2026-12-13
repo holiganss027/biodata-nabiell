@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Identitas Diri | WILDAN MUCKTAFY NABIEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="penilaian.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand-logo">nabiell<span>.</span></a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Buka atau tutup menu navigasi"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Beranda</a></li>
+          <li><a href="#about" class="nav-link">Tentang Saya</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-badge">Personal Profile</span>
+          <h1 class="hero-title">
+            Halo, Saya <span class="text-navy">wildan mucktafy nabiel</span>
+          </h1>
+
+          <p class="hero-typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">Saya seorang </span>
+            <span id="typingText" class="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            saya pelajar dari sekolah man lumajang, saya ingin mendalami tentang informatika yang di dalamnya ada coding, perakitan computer, dll
+          </p>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">Tentang Saya</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <img
+              src="w.jpeg"
+              alt="Foto profil wildan mucktafy nabiel"
+              class="profile-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section section-cream" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Biodata</span>
+          <h2 class="section-title">Tentang Saya</h2>
+          <p class="section-subtitle">
+            biodata,serta cerita singkat saya.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card biodata-card reveal">
+            <h3 class="card-heading">Biodata Pribadi</h3>
+            <dl class="biodata-list">
+              <div class="biodata-row">
+                <dt>Nama Lengkap</dt>
+                <dd>wildan mucktafy nabiel</dd>
+              </div>
+              <div class="biodata-row">
+                <dt>Tempat, Tanggal Lahir</dt>
+                <dd>LUMAJANG, 27 AGUSTUS 1927</dd>
+              </div>
+              <div class="biodata-row">
+                <dt>Alamat</dt>
+                <dd>SOELOKGONDANG CTY / LUMAJANG, JAWA TIMOER</dd>
+              </div>
+              <div class="biodata-row">
+                <dt>Jenis Kelamin</dt>
+                <dd>Laki-laki</dd>
+              </div>
+              <div class="biodata-row">
+                <dt>Status</dt>
+                <dd>Pelajar </dd>
+              </div>
+            </dl>
+          </article>
+
+          
+          <div class="about-stories">
+            <article class="card story-card reveal">
+              <h3 class="card-heading">Cerita Singkat tentang Saya</h3>
+              <p>
+               Saya adalah seorang pelajar Madrasah Aliyah Negeri (MAN) yang mengambil jurusan Informatika. Saya memiliki ketertarikan pada dunia teknologi, komputer, dan pemrograman. Selama menjalani pendidikan, saya terus berusaha mengembangkan pengetahuan dan keterampilan, khususnya dalam bidang teknologi informasi.
+              <p>
+                Saya senang mempelajari hal-hal baru, mencoba berbagai tantangan, serta mengembangkan kemampuan dalam membuat website menggunakan HTML, CSS, dan JavaScript. Saya juga berusaha menjadi pribadi yang disiplin, bertanggung jawab, kreatif, dan mampu bekerja sama dengan orang lain. Bagi saya, belajar adalah proses untuk terus berkembang dan mempersiapkan diri menghadapi masa depan.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section section-cream" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Dokumentasi Momen</span>
+          <h2 class="section-title">Galery</h2>
+        </div>
+
+        <div class="gallery-grid">
+      
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto: Momen Kegiatan 1">
+            <img src="t.jpeg" alt="Momen Kegiatan 1 - saya" />
+            <figcaption class="gallery-caption">Goa Tetes</figcaption>
+          </figure>
+
+        
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto: Momen Kegiatan 2">
+            <img src="a.jpeg" alt="Momen Kegiatan 2 - [Keterangan Singkat]" />
+            <figcaption class="gallery-caption">Saya</figcaption>
+          </figure>
+
+          
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto: Momen Kegiatan 3">
+            <img src="x.jpeg" alt="Momen Kegiatan 3 - [Keterangan Singkat]" />
+            <figcaption class="gallery-caption">Goa Tetes</figcaption>
+          </figure>
+
+          
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto: Momen Kegiatan 4">
+            <img src="l.jpeg" alt="Momen Kegiatan 4 - [Keterangan Singkat]" />
+            <figcaption class="gallery-caption">NaOH 2M</figcaption>
+          </figure>
+
+        
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto: Momen Kegiatan 5">
+            <img src="k.jpeg" alt="Momen Kegiatan 5 - [Keterangan Singkat]" />
+            <figcaption class="gallery-caption">Profesor</figcaption>
+          </figure>
+
+
+          <figure class="gallery-item reveal" tabindex="0" role="button" aria-label="Perbesar foto: Momen Kegiatan 6">
+            <img src="km.jpeg" alt="Momen Kegiatan 6 - [Keterangan Singkat]" />
+            <figcaption class="gallery-caption">informatika</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">wildan mucktafy nabiell<span>.</span></a>
+        <p class="footer-tagline">
+         terimakasih telah melihat website tentang biodata saya. MUCKTAFY
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigasi Footer">
+        <h4 class="footer-heading">Navigasi</h4>
+        <ul>
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#about">Tentang Saya</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+
+        </ul>
+      </nav>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> wildan mukctafy nabiell. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Pratinjau Foto Galeri">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <figure class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau foto">&times;</button>
+      <img src="" alt="" id="lightboxImage" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+
+  <script src="penilaian.js"></script>
+</body>
+</html>
